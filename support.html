@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Optical Comparator: Support</title>
 <style>
-:root { color-scheme: light; --bg: #f3f4f2; --surface: #fff; --ink: #16191b; --ink-2: #3e474c; --muted: #5c666c; --line: #d2d7d8; --accent: #a34700; }
-@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --bg: #111416; --surface: #1a1f22; --ink: #eaedee; --ink-2: #bcc5ca; --muted: #97a3aa; --line: #2f383d; --accent: #ff9d4d; } }
+:root { color-scheme: light; --bg: #f3f4f2; --surface: #fff; --ink: #16191b; --ink-2: #3e474c; --muted: #5c666c; --line: #d2d7d8; --accent: #8f001a; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --bg: #111416; --surface: #1a1f22; --ink: #eaedee; --ink-2: #bcc5ca; --muted: #97a3aa; --line: #2f383d; --accent: #ff6b7a; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
 main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
@@ -41,6 +41,10 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 <li>Drag the box edges so they fit closely around the part before you start.</li>
 <li>Walk slowly all the way around. Then scan again from another height, or flip the part to catch the underside if it is rigid.</li>
 </ul>
+<h3>How do I scan a larger area, such as an engine bay?</h3>
+<p>Area scans are part of Pro. Leave a ruler or another known length in view, then sweep slowly in overlapping rows from several heights and angles. Afterward, measure that known length in the scan and use it to set the scale.</p>
+<h3>Can I turn the flashlight off?</h3>
+<p>Yes. Use the flashlight button on the scan screen. The app remembers your choice. Turn it off if a shiny surface shows bright glare.</p>
 <h3>Why did my part scan badly?</h3>
 <p>Shiny, clear or plain featureless parts are hard to scan because the app has little detail to line the photos up with. A light dusting of matte powder or scanning spray helps. Check first that it is safe for your part.</p>
 <h3>Can I leave the app while the model is being built?</h3>
@@ -50,7 +54,7 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 <h3>How accurate are the measurements?</h3>
 <p>Treat them as approximate. Measure at least one dimension with calipers before you rely on the numbers, and don't use a scan for inspection or for anything where a wrong size could cause harm.</p>
 <h3>What do length, width and height mean?</h3>
-<p>Height is the vertical size of the part as it was scanned. Length and width are the sides of the smallest rectangle that fits around its footprint. They are overall sizes, not the sizes of holes or other features.</p>
+<p>Height is the vertical size of the part as it was scanned. Length and width are the sides of the smallest rectangle that fits around its footprint. They are overall sizes, not the sizes of holes or other features. To size a feature, measure between two points, which is part of Pro. For an area scan, they show only the extent of what was scanned.</p>
 <h3>How do I correct the size?</h3>
 <p>Open the scan and tap <b>Correct the scale from a caliper measurement</b>. Choose a side and enter its real size. All three dimensions and the STL and OBJ exports are scaled by the same amount. The USDZ file is not changed. The correction is saved with the scan, and you can undo it there.</p>
 
@@ -62,9 +66,19 @@ a { color: var(--accent); overflow-wrap: anywhere; }
 <h3>Can I edit the scan like a normal CAD part?</h3>
 <p>No. The exports are meshes, without editable features. Use the mesh as a reference and model the part over it.</p>
 <h3>Where are my files?</h3>
-<p>Share them from the scan's Export section, or open the Files app and look under On My iPhone, in the app's Scans folder.</p>
+<p>STL and OBJ files are made when you share them from the scan's Export section. To keep one on your iPhone, choose Save to Files. Each scan's USDZ model is also in the Files app under On My iPhone, in the app's Scans folder.</p>
 <h3>How do I delete a scan?</h3>
 <p>Swipe left on it in the scan list and tap Delete. This removes its photos, model and exports from the app, and it can't be undone. Copies you have shared elsewhere are not affected.</p>
+
+<h2>Optical Comparator Pro</h2>
+<h3>What does Pro include?</h3>
+<p>Area scans such as an engine bay, measuring between two points, and unlimited STL and OBJ exports. Everyone can scan parts, view models, see the overall size, correct the scale with a caliper measurement and export USDZ for free, and gets 3 STL or OBJ exports.</p>
+<h3>How do I cancel or change my plan?</h3>
+<p>On your iPhone, open Settings, tap your name, then Subscriptions, then Optical Comparator. Apple handles billing and refunds. You can request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<h3>I subscribed, but the app doesn't show it</h3>
+<p>Open the Pro screen and tap Restore Purchases while signed in with the Apple Account you subscribed with.</p>
+<h3>Can I still open my area scans if I cancel?</h3>
+<p>Yes. Scans you already made stay viewable.</p>
 </main>
 </body>
 </html>
