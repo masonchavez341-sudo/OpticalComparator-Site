@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optical Comparator: Support</title>
+<style>
+:root { color-scheme: light; --bg: #f3f4f2; --surface: #fff; --ink: #16191b; --ink-2: #3e474c; --muted: #5c666c; --line: #d2d7d8; --accent: #a34700; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --bg: #111416; --surface: #1a1f22; --ink: #eaedee; --ink-2: #bcc5ca; --muted: #97a3aa; --line: #2f383d; --accent: #ff9d4d; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+nav b { margin-right: auto; }
+nav a { padding: 6px 0; }
+h1 { font-size: 30px; line-height: 1.2; margin: 28px 0 6px; }
+h2 { font-size: 20px; margin: 32px 0 6px; }
+h3 { font-size: 16px; margin: 20px 0 4px; }
+p, li { color: var(--ink-2); }
+p { margin: 6px 0 12px; }
+b { color: var(--ink); }
+a { color: var(--accent); overflow-wrap: anywhere; }
+.muted { color: var(--muted); font-size: 14px; }
+.contact { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
+@media (max-width: 480px) { nav b { flex-basis: 100%; } }
+</style>
+</head>
+<body>
+<main>
+<nav><b>Optical Comparator: 3D Scan</b><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+<h1>Support</h1>
+<p class="contact">Need help? Email <a href="mailto:opticalcomparator4@gmail.com">opticalcomparator4@gmail.com</a>. Please include your iPhone model, your iOS version and what you were scanning.</p>
+
+<h2>Scanning</h2>
+<h3>Which iPhones can scan?</h3>
+<p>You need an iPhone with a LiDAR Scanner, which means iPhone 12 Pro or a later Pro model, running iOS 18 or later. On other iPhones the New scan button is turned off.</p>
+<h3>How do I get a good scan?</h3>
+<ul>
+<li>Use even, soft light and avoid hard shadows.</li>
+<li>Put the part on a plain surface with some space around it.</li>
+<li>Drag the box edges so they fit closely around the part before you start.</li>
+<li>Walk slowly all the way around. Then scan again from another height, or flip the part to catch the underside if it is rigid.</li>
+</ul>
+<h3>Why did my part scan badly?</h3>
+<p>Shiny, clear or plain featureless parts are hard to scan because the app has little detail to line the photos up with. A light dusting of matte powder or scanning spray helps. Check first that it is safe for your part.</p>
+<h3>Can I leave the app while the model is being built?</h3>
+<p>Keep it open until the model is finished. The phone may get warm. If it is interrupted, open the scan again from the list and the app will try to pick up where it stopped.</p>
+
+<h2>Dimensions</h2>
+<h3>How accurate are the measurements?</h3>
+<p>Treat them as approximate. Measure at least one dimension with calipers before you rely on the numbers, and don't use a scan for inspection or for anything where a wrong size could cause harm.</p>
+<h3>What do length, width and height mean?</h3>
+<p>Height is the vertical size of the part as it was scanned. Length and width are the sides of the smallest rectangle that fits around its footprint. They are overall sizes, not the sizes of holes or other features.</p>
+<h3>How do I correct the size?</h3>
+<p>Open the scan and tap <b>Correct the scale from a caliper measurement</b>. Choose a side and enter its real size. All three dimensions and the STL and OBJ exports are scaled by the same amount. The USDZ file is not changed. The correction is saved with the scan, and you can undo it there.</p>
+
+<h2>Exporting to CAD</h2>
+<h3>Which file should I use?</h3>
+<p>Use STL or OBJ for CAD. Both hold the shape only. Use USDZ to view the part in color or in AR.</p>
+<h3>The part comes in at the wrong size</h3>
+<p>STL and OBJ files are in millimeters. Choose millimeters in your CAD program's import options.</p>
+<h3>Can I edit the scan like a normal CAD part?</h3>
+<p>No. The exports are meshes, without editable features. Use the mesh as a reference and model the part over it.</p>
+<h3>Where are my files?</h3>
+<p>Share them from the scan's Export section, or open the Files app and look under On My iPhone, in the app's Scans folder.</p>
+<h3>How do I delete a scan?</h3>
+<p>Swipe left on it in the scan list and tap Delete. This removes its photos, model and exports from the app, and it can't be undone. Copies you have shared elsewhere are not affected.</p>
+</main>
+</body>
+</html>
